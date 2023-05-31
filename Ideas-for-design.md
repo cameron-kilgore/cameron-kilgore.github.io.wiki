@@ -5,3 +5,5 @@
 <li>Linkedin profile photo</li>
 <li>Stylistic photos from Pinterest</li>
 </ul>
+
+### Overall mis between the creative MT and the computing technical stuff on show.
