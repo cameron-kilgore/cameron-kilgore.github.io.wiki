@@ -1,7 +1,7 @@
 # Idea for types of images/design style
 <ul>
-Ask for CENSIS photo of winning hackathon
-Musical theatre photos - cecilians
-Linkedin profile photo
-Stylistic photos from Pinterest
+<li>Ask for CENSIS photo of winning hackathon</li>
+<li>Musical theatre photos - cecilians</li>
+<li>Linkedin profile photo</li>
+<li>Stylistic photos from Pinterest</li>
 </ul>
